@@ -1,0 +1,157 @@
+:root {
+  --color-bg: #f6f3f3;
+  --color-bg-alt: #eeece6;
+  --color-surface: #ffffff;
+  --color-footer-bg: #eceaea;
+
+  --color-text: #2b241d;
+  --color-text-muted: #a89f93;
+  --color-border: #e1e1e1;
+
+  --color-btn-normal: #382e2b;
+  --color-btn-normal-text: #f7f5f2;
+  --color-btn-hover: #8d7d73;
+  --color-btn-disabled: #b8ada2;
+  --color-btn-disabled-text: #f7f5f2;
+  --color-btn-cart: #5b3a32;
+  --color-btn-cart-text: #f7f5f2;
+
+  --radius-md: 10px;
+  --shadow-card: 0 1px 2px rgba(43, 36, 29, 0.06);
+  --shadow-card-hover: 0 10px 24px rgba(43, 36, 29, 0.12);
+  --shadow-modal: 0 20px 60px rgba(43, 36, 29, 0.25);
+
+  --font-family: "Merriweather", Georgia, "Times New Roman", serif;
+
+  --fs-h1: 24px;
+  --lh-h1: 36px;
+  --fw-h1: 700;
+
+  --fs-h2: 18px;
+  --lh-h2: 27px;
+  --fw-h2: 400;
+
+  --fs-h3: 16px;
+  --lh-h3: 24px;
+  --fw-h3: 700;
+
+  --fs-h4: 14px;
+  --lh-h4: 21px;
+  --fw-h4: 700;
+
+  --fs-h5: 14px;
+  --lh-h5: 21px;
+  --fw-h5: 400;
+
+  --fs-h6: 14px;
+  --lh-h6: 21px;
+  --fw-h6: 300;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--fs-h5);
+  line-height: var(--lh-h5);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+  font-weight: var(--fw-h1);
+}
+
+.h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  font-weight: var(--fw-h2);
+}
+
+.h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  font-weight: var(--fw-h3);
+}
+
+.h4 {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-h4);
+  font-weight: var(--fw-h4);
+}
+
+.h5 {
+  font-size: var(--fs-h5);
+  line-height: var(--lh-h5);
+  font-weight: var(--fw-h5);
+}
+
+.h6 {
+  font-size: var(--fs-h6);
+  line-height: var(--lh-h6);
+  font-weight: var(--fw-h6);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding: 0 12px;
+  }
+}
