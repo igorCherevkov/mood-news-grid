@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS news (
+  id SERIAL PRIMARY KEY,
+  guid TEXT UNIQUE NOT NULL,
+  source TEXT NOT NULL,
+  title TEXT NOT NULL,
+  description TEXT NOT NULL,
+  link TEXT NOT NULL,
+  published_at TIMESTAMPTZ,
+  fetched_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
